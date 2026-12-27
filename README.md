@@ -6,7 +6,7 @@ An unofficial companion app for **Prehistoric Hunt** custom maps and custom obje
 
 ## Download
 
-Get the latest version from the **[Releases page](https://github.com/smallwilliams/custom_map_companion/releases/latest)**. Run `Custom Map Companion Setup v1.1.exe` to install it. It installs just for your Windows user, so it doesn't need admin rights, and adds a Start menu shortcut and an uninstaller.
+Get the latest version from the **[Releases page](https://github.com/smallwilliams/custom_map_companion/releases/latest)**. Download `Custom Map Companion.exe`, put it anywhere you like and run it. Nothing needs installing.
 
 ## What it does
 
@@ -25,12 +25,12 @@ Get the latest version from the **[Releases page](https://github.com/smallwillia
 
 ## Windows SmartScreen
 
-The installer isn't code-signed, so Windows may show *"Windows protected your PC"* when you run it. Click **More info**, then **Run anyway**.
+The app isn't code-signed, so Windows may show *"Windows protected your PC"* when you run it. Click **More info**, then **Run anyway**.
 
 You can check your download is genuine by comparing its SHA-256 checksum, listed on each release, with the output of this PowerShell command:
 
 ```powershell
-Get-FileHash ".\Custom Map Companion Setup v1.1.exe" -Algorithm SHA256
+Get-FileHash ".\Custom Map Companion.exe" -Algorithm SHA256
 ```
 
 ## Requirements
