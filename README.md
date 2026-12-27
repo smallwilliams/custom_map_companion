@@ -1,0 +1,46 @@
+# Custom Map Companion
+
+An unofficial companion app for **Prehistoric Hunt** custom maps and custom objects, by SmallWilliams. It works directly with the files the game's map editor saves in its `maps` folder.
+
+![Screenshot](screenshot.png)
+
+## Download
+
+Get the latest version from the **[Releases page](https://github.com/smallwilliams/custom_map_companion/releases/latest)**. Run `Custom Map Companion Setup v1.1.exe` to install it. It installs just for your Windows user, so it doesn't need admin rights, and adds a Start menu shortcut and an uninstaller.
+
+## What it does
+
+- **Export:** pick a map from your maps folder and save any of its custom objects as `.pho` object files. Each file holds the object's settings (scale, colliders, materials) plus its model and texture files, so it can be added to another map.
+- **Add:** pick a map and see the custom objects already in it, with how many copies are placed. Add object files to it, remove objects (and their placed copies), reload an object from its updated file, or clear out object folders the map no longer uses. Backups are made before anything changes.
+- **Build:** turn a folder holding an `.obj`, its `.mtl` and textures into an object file. It builds box colliders automatically, with smooth ramps on stairs, and sets each material's metallic and smoothness values. It can also open an existing object file so you can edit its colliders and materials.
+- **Player:** your hunter's progress read from the game's own data: level and XP, coins, lodge trophies with their medals, a skin-type checklist for every dinosaur, and your Steam achievements. This page only reads files and never changes your game.
+- Light and dark mode.
+
+## Good to know
+
+- Close the map in the game's editor before changing it in the app.
+- After changing a map, open it in the editor and press **Generate**.
+- If the game shows "Null refObject" errors after you re-open a map you just changed, restart the game fully.
+- Prehistoric Hunt can't show transparent materials. Glass looks best at full metallic and full smoothness.
+
+## Windows SmartScreen
+
+The installer isn't code-signed, so Windows may show *"Windows protected your PC"* when you run it. Click **More info**, then **Run anyway**.
+
+You can check your download is genuine by comparing its SHA-256 checksum, listed on each release, with the output of this PowerShell command:
+
+```powershell
+Get-FileHash ".\Custom Map Companion Setup v1.1.exe" -Algorithm SHA256
+```
+
+## Requirements
+
+Windows 10 or 11 (64-bit) and Prehistoric Hunt on Steam.
+
+## Disclaimer
+
+Prehistoric Hunt is made by Antiproto. This is an unofficial fan tool and is not affiliated with or endorsed by Antiproto or Valve. Always keep your own backups of maps you care about.
+
+## Licence
+
+[MIT](LICENSE)
