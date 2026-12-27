@@ -6,7 +6,7 @@ An unofficial companion app for **Prehistoric Hunt** custom maps and custom obje
 
 ## Download
 
-Get the latest version from the **[Releases page](https://github.com/smallwilliams/custom_map_companion/releases/latest)**. Download `Custom Map Companion.exe`, put it anywhere you like and run it. Nothing needs installing.
+Get the latest version from the **[Releases page](https://github.com/smallwilliams/custom_map_companion/releases/latest)**. Download `Custom.Map.Companion.exe`, put it anywhere you like and run it. Nothing needs installing.
 
 ## What it does
 
@@ -30,7 +30,7 @@ The app isn't code-signed, so Windows may show *"Windows protected your PC"* whe
 You can check your download is genuine by comparing its SHA-256 checksum, listed on each release, with the output of this PowerShell command:
 
 ```powershell
-Get-FileHash ".\Custom Map Companion.exe" -Algorithm SHA256
+Get-FileHash ".\Custom.Map.Companion.exe" -Algorithm SHA256
 ```
 
 ## Requirements
