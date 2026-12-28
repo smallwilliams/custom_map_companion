@@ -11,9 +11,10 @@ Get the latest version from the **[Releases page](https://github.com/smallwillia
 ## What it does
 
 - **Export:** pick a map from your maps folder and save any of its custom objects as `.pho` object files. Each file holds the object's settings (scale, colliders, materials) plus its model and texture files, so it can be added to another map.
-- **Add:** pick a map and see the custom objects already in it, with how many copies are placed. Add object files to it, remove objects (and their placed copies), reload an object from its updated file, or clear out object folders the map no longer uses. Backups are made before anything changes.
+- **Add:** pick a map and see the custom objects already in it, with how many copies are placed. Add object files to it, remove objects (and their placed copies), reload an object from its updated file, or clear out object folders the map no longer uses. Backups are made before anything changes, and **Delete all backups** moves a map's old backups to the Recycle Bin when you no longer need them.
 - **Build:** turn a folder holding an `.obj`, its `.mtl` and textures into an object file. It builds box colliders automatically, with smooth ramps on stairs, and sets each material's metallic and smoothness values. It can also open an existing object file so you can edit its colliders and materials.
-- **Map:** turn the game's plain grey in-game map into a coloured one. Pick a green or desert-sand land colour and add sandy beaches, then save. It writes `map.png` (the in-game map) and a matching `preview_image.png`, the main picture for your map on the Steam Workshop. Any map picture you made yourself is backed up first.
+- **Map:** turn the game's plain grey in-game map into a coloured one. Pick a green or desert-sand land colour and add sandy beaches, then save. It writes `map.png` (the in-game map) and a matching `preview_image.png`, the main picture for your map on the Steam Workshop. You can also mark the map's special locations (camps) with pins and names on `preview_image.png`. Any map picture you made yourself is backed up first.
+  The **Locations & Dinosaurs** tab lists the map's special locations with their descriptions, and the dinosaur species set for the map.
 - **Player:** your hunter's progress read from the game's own data: level and XP, coins, lodge trophies with their medals, a skin-type checklist for every dinosaur, and your Steam achievements. This page only reads files and never changes your game.
 - Light and dark mode, and one maps folder for every page, set on the Welcome page.
 
