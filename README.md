@@ -2,7 +2,7 @@
 
 An unofficial companion app for **Prehistoric Hunt** custom maps and custom objects, by SmallWilliams. It works directly with the files the game's map editor saves in its `maps` folder.
 
-![Screenshot](screenshot.png)
+![Screenshot](screenshot_hunters_retreat.png)
 
 ## Download
 
