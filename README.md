@@ -11,7 +11,7 @@ Get the latest version from the **[Releases page](https://github.com/smallwillia
 ## What it does
 
 - **Export:** pick a map from your maps folder and save any of its custom objects as `.pho` object files. Each file holds the object's settings (scale, colliders, materials) plus its model and texture files, so it can be added to another map.
-- **Add:** pick a map and see the custom objects already in it, with how many copies are placed. Add object files to it, remove objects (and their placed copies), reload an object from its updated file, or clear out object folders the map no longer uses. Backups are made before anything changes, and **Delete all backups** moves a map's old backups to the Recycle Bin when you no longer need them.
+- **Add:** pick a map and see the custom objects already in it, with how many copies are placed. Add object files to it, remove objects (and their placed copies), reload an object from its updated file (or **Reload all** of them in one go), or clear out object folders the map no longer uses. Backups are made before anything changes, and **Delete all backups** moves a map's old backups to the Recycle Bin when you no longer need them.
 - **Build:** turn a folder holding an `.obj`, its `.mtl` and textures into an object file. It builds box colliders automatically, with smooth ramps on stairs, and sets each material's metallic and smoothness values. It can also open an existing object file so you can edit its colliders and materials.
 - **Map:** turn the game's plain grey in-game map into a coloured one. Pick a green or desert-sand land colour and add sandy beaches, then save. It writes `map.png` (the in-game map) and a matching `preview_image.png`, the main picture for your map on the Steam Workshop. You can also mark the map's special locations (camps) with pins and names on `preview_image.png`. Any map picture you made yourself is backed up first.
   The **Locations & Dinosaurs** tab lists the map's special locations with their descriptions, and the dinosaur species set for the map.
@@ -20,7 +20,7 @@ Get the latest version from the **[Releases page](https://github.com/smallwillia
 
 ## Good to know
 
-- Close the map in the game's editor before changing it in the app.
+- Close the map in the game's editor before changing it in the app. It's safest to close the game too, and start it again afterwards.
 - To colour a map: press **Generate** in the editor first, save the map on the Map page, then go back to the game and click **Publish to Workshop**. Pressing Generate again replaces `map.png` with a new grey one, so save it again on the Map page afterwards.
 - After changing a map, open it in the editor and press **Generate**.
 - If the game shows "Null refObject" errors after you re-open a map you just changed, restart the game fully.
